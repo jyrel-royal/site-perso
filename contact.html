@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jyrel Royal EKIABEKA MATONDO - Me contacter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <nav class="menu">
+    <a href="index.html">Accueil</a>
+    <a href="loisir.html">Mes loisirs</a>
+    <a href="contact.html">Me contacter</a>
+  </nav>
+
+  <h1 class="centre">Me contacter</h1>
+
+  <hr>
+
+  <h2>Mes coordonnées</h2>
+  <p><strong>Email :</strong> <a href="mailto:jordan.mbossa@exemple.cg">jordan.mbossa@exemple.cg</a></p>
+  <p><strong>Téléphone :</strong> 06 000 00 00</p>
+  <p><strong>Ville :</strong> Brazzaville, Congo</p>
+
+  <h2>Écrivez-moi</h2>
+
+  <form action="mailto:jordan.mbossa@exemple.cg" method="post" enctype="text/plain">
+
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" placeholder="Ton nom" required>
+
+    <label for="email">Email :</label>
+    <input type="email" id="email" name="email" placeholder="ton@email.com" required>
+
+    <label for="sujet">Sujet :</label>
+    <select id="sujet" name="sujet">
+      <option value="stage">Stage</option>
+      <option value="projet">Projet</option>
+      <option value="autre">Autre</option>
+    </select>
+
+    <label for="message">Message :</label>
+    <textarea id="message" name="message" rows="5" placeholder="Écris ton message ici..." required></textarea>
+
+    <label>
+      <input type="checkbox" name="copie"> Je veux recevoir une copie
+    </label>
+
+    <button type="submit">Envoyer</button>
+
+  </form>
+
+  <p><a href="index.html">← Retour à l'accueil</a></p>
+
+</body>
+</html>

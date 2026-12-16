@@ -1,0 +1,158 @@
+/* style.css - Feuille de style de mon site personnel */
+
+/* 1. la page entière */
+body {
+   background-color: #F4F6F3;
+   font-family: Arial, Helvetica, sans-serif;
+   color: #222222;
+   line-height: 1.6;
+   max-width: 800px;
+   margin: 0 auto;
+   padding: 20px;
+ }
+ 
+ /* 2. les titres */
+ h1 {
+   color: #444875;
+   font-size: 2.2em;
+ }
+ 
+ h2 {
+   color: #444875;
+   border-bottom: 3px solid #046120b2;
+   padding-bottom: 4px;
+   margin-top: 30px;
+ }
+ 
+ /* 3. les liens et le séparateur */
+ a {
+   color: #4b1717;
+   text-decoration: none;
+ }
+ 
+ a:hover {
+   text-decoration: underline;
+ }
+ 
+ hr {
+   border: none;
+   border-top: 1px solid #CCCCCC;
+ }
+ 
+ /* 4. Classe et identifiant */
+ .centre {
+   text-align: center;
+ }
+ 
+ #photo-profil {
+   display: block;
+   margin: 0 auto;
+   width: 160px;
+   height: 160px;
+   object-fit: cover;
+   border-radius: 50%;
+   border: 4px solid #046120b2;
+ }
+ 
+ .menu {
+   background-color: #444875;
+   padding: 10px;
+   border-radius: 8px;
+   text-align: center;
+ }
+ 
+ .menu a {
+   color: white;
+   font-weight: bold;
+   margin: 0 12px;
+ }
+ 
+ /* 5. les tableaux */
+ table {
+   border-collapse: collapse;
+   width: 100%;
+   background-color: white;
+   margin-bottom: 20px;
+ }
+ 
+ caption {
+   font-weight: bold;
+   padding: 8px;
+ }
+ 
+ th, td {
+   border: 1px solid #CCCCCC;
+   padding: 8px 12px;
+   text-align: left;
+ }
+ 
+ th {
+   background-color: #444875;
+   color: white;
+ }
+ 
+ tbody tr:nth-child(even) {
+   background-color: #EEF3EE;
+ }
+ 
+ /* 6. Le Formulaire */
+ form {
+   background-color: white;
+   padding: 20px;
+   border-radius: 10px;
+ }
+ 
+ label {
+   display: block;
+   font-weight: bold;
+   margin-top: 12px;
+ }
+ 
+ input, select, textarea {
+   width: 100%;
+   box-sizing: border-box;
+   padding: 8px;
+   border: 1px solid #AAAAAA;
+   border-radius: 5px;
+   font-family: inherit;
+   font-size: 1em;
+ }
+ 
+ input[type="checkbox"] {
+   width: auto;
+ }
+ 
+ input:focus, select:focus, textarea:focus {
+   outline: 2px solid #046120b2;
+ }
+ 
+ button {
+   margin-top: 15px;
+   background-color: #4b1717;
+   color: white;
+   border: none;
+   padding: 10px 25px;
+   border-radius: 5px;
+   font-size: 1em;
+   cursor: pointer;
+ }
+ 
+ button:hover {
+   background-color: #444875;
+ }
+ 
+ /* 7. Sur les petits écrans (téléphone) */
+ @media (max-width: 600px) {
+   body {
+     padding: 10px;
+   }
+ 
+   h1 {
+     font-size: 1.6em;
+   }
+ 
+   .menu a {
+     display: block;
+     margin: 6px 0;
+   }
+ }
